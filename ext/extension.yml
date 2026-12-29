@@ -1,0 +1,6 @@
+id: oddspiders
+name: OddSpiders
+main: spiders.SpidersExtension
+api: 2.11.0
+version: 0.2.0
+authors: [nufegiyq]
