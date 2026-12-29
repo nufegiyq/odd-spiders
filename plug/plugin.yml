@@ -1,0 +1,14 @@
+name: OddSpiders
+version: 0.2.0
+main: spiders.SpidersPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot]
+description: New looks for spiders. They behave exactly like the game's own (alpha)
+commands:
+  spiders:
+    description: Bring one of the new spiders
+    usage: /spiders [come [wolf|mantis] | crowd 1-30 [wolf|mantis] | show | stay | walk | remove | natural on|off | pack]
+    permission: oddspiders.admin
+permissions:
+  oddspiders.admin:
+    default: op
